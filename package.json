@@ -110,7 +110,7 @@
   "author": "有来开源组织",
   "license": "MIT",
   "engines": {
-    "node": ">=18.0.0 <19"
+    "node": ">=18.0.0"
   },
   "packageManager": "pnpm@8.10.5"
 }
